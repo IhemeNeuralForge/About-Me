@@ -1,0 +1,39 @@
+body {
+    background-color:black;
+    color:white;
+}
+header {
+    background-color:gray;
+    border-radius: 0%;
+    padding: 50px;
+    text-align:center;
+    font-family: Arial;
+    font-size: 30px;
+    color:black;
+}
+footer {
+    background-color:white;
+    border-radius: 0%;
+    padding: 20px;
+    text-align:left;
+    font-family: Arial;
+    font-size: 20px;
+    color: black;
+}
+
+img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+
+.about-me {
+    background-color: lightgray;
+    border-radius: 25px;
+    padding: 20px;
+    margin: 20px;
+    text-align:center;
+    font-family: Arial;
+    font-size: 18px;
+    color: black;
+}
